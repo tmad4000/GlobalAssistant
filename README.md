@@ -1,4 +1,4 @@
-# AI OS (GlobalAssistant)
+# AI OS (GlobalAssistant) ![Alpha](https://img.shields.io/badge/status-alpha-red)
 
 Desktop AI assistant for macOS with Claude Code integration.
 
